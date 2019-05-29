@@ -2,7 +2,7 @@ Welcome to the Abnormal-Situation-Detection wiki!
 
 
 # 참여기관 (책임자)
-한국로봇융합연구원 (최영호)
+
 
 # 목표
 ### 환경지도 정밀도
