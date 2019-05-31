@@ -2,7 +2,7 @@ Welcome to the Abnormal-Situation-Detection wiki!
 
 
 # 참여기관 (책임자)
-한국전자통신연구원 신호철
+* 한국전자통신연구원 신호철 책임연구원 (creatrix@etri.re.kr)
 
 # 목표
 ### 환경지도 정밀도
