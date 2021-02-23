@@ -8,4 +8,4 @@
 
 
 # Open Source 사용 현황
-* [2020년 12월 22일 소스](https://github.com/lge-robot-navi/Abnormal-Situation-Detection/wiki/Open-Source-%EC%82%AC%EC%9A%A9-%ED%98%84%ED%99%A9-(2020%EB%85%84-12%EC%9B%94-22))
+* [2020년 12월 22일 소스](https://github.com/lge-robot-navi/Abnormal-Situation-Detection/wiki/Open-Source-%EC%82%AC%EC%9A%A9-%ED%98%84%ED%99%A9-(2020%EB%85%84-12%EC%9B%94-22%EC%9D%BC))
